@@ -14,16 +14,16 @@ tasks.compileJava {
 }
 
 dependencies {
-    compileOnly("org.jspecify:jspecify:1.0.0")
+    compileOnly("org.jspecify:jspecify:1.0.1")
 
-    compileOnly("io.netty:netty-all:4.2.13.Final")
-    testImplementation("io.netty:netty-all:4.2.13.Final")
+    compileOnly("io.netty:netty-all:4.2.22.Final")
+    testImplementation("io.netty:netty-all:4.2.22.Final")
 
-    testImplementation(platform("org.junit:junit-bom:6.0.3"))
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 
-    testImplementation("org.mockito:mockito-core:5.23.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 }
 
 tasks.withType<Test> {

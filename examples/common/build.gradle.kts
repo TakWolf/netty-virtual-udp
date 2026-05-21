@@ -9,21 +9,21 @@ java {
 }
 
 dependencies {
-    compileOnly("org.jspecify:jspecify:1.0.0")
+    compileOnly("org.jspecify:jspecify:1.0.1")
 
-    api("io.netty:netty-all:4.2.13.Final")
+    api("io.netty:netty-all:4.2.22.Final")
     api(project(":netty-virtual-udp"))
 
-    api("org.apache.commons:commons-lang3:3.20.0")
-    api("commons-codec:commons-codec:1.22.0")
+    api("org.apache.commons:commons-lang3:3.22.0")
+    api("commons-codec:commons-codec:1.23.0")
 
-    api("org.slf4j:slf4j-api:2.0.18")
-    implementation("ch.qos.logback:logback-classic:1.5.32")
+    api("org.slf4j:slf4j-api:2.0.20")
+    implementation("ch.qos.logback:logback-classic:1.6.8")
 
-    compileOnly("org.projectlombok:lombok:1.18.46")
-    annotationProcessor("org.projectlombok:lombok:1.18.46")
+    compileOnly("org.projectlombok:lombok:1.18.48")
+    annotationProcessor("org.projectlombok:lombok:1.18.48")
 
-    testImplementation(platform("org.junit:junit-bom:6.0.3"))
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
