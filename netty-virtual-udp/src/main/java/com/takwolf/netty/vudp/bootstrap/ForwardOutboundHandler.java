@@ -7,7 +7,7 @@ import java.net.SocketAddress;
 
 final class ForwardOutboundHandler extends ChannelHandlerAdapter implements ChannelOutboundHandler {
     private final VirtualChannel virtualChannel;
-    
+
     ForwardOutboundHandler(VirtualChannel virtualChannel) {
         this.virtualChannel = virtualChannel;
     }
