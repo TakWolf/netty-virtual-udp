@@ -6,16 +6,16 @@ import org.junit.jupiter.api.Test;
 
 import static org.mockito.Mockito.*;
 
-public class ChannelPromiseUtilTests {
+class ChannelPromiseUtilTests {
     @Test
-    public void shouldNotLogWhenTrySuccessOnVoidPromise() {
+    void shouldNotLogWhenTrySuccessOnVoidPromise() {
         ChannelPromise promise = mock(VoidChannelPromise.class);
         ChannelPromiseUtil.safeSetSuccess(promise);
         verify(promise, never()).trySuccess();
     }
 
     @Test
-    public void shouldNotLogWhenTrySuccessReturnTrue() {
+    void shouldNotLogWhenTrySuccessReturnTrue() {
         ChannelPromise promise = mock(ChannelPromise.class);
         when(promise.trySuccess()).thenReturn(true);
         ChannelPromiseUtil.safeSetSuccess(promise);
@@ -23,14 +23,14 @@ public class ChannelPromiseUtilTests {
     }
 
     @Test
-    public void shouldLogWarningWhenTrySuccessReturnFalse() {
+    void shouldLogWarningWhenTrySuccessReturnFalse() {
         ChannelPromise promise = mock(ChannelPromise.class);
         when(promise.trySuccess()).thenReturn(false);
         ChannelPromiseUtil.safeSetSuccess(promise);
     }
 
     @Test
-    public void shouldNotLogWhenTryFailureOnVoidPromise() {
+    void shouldNotLogWhenTryFailureOnVoidPromise() {
         ChannelPromise promise = mock(VoidChannelPromise.class);
         Throwable cause = new RuntimeException("test");
         ChannelPromiseUtil.safeSetFailure(promise, cause);
@@ -38,7 +38,7 @@ public class ChannelPromiseUtilTests {
     }
 
     @Test
-    public void shouldNotLogWhenTryFailureReturnTrue() {
+    void shouldNotLogWhenTryFailureReturnTrue() {
         ChannelPromise promise = mock(ChannelPromise.class);
         Throwable cause = new RuntimeException("test");
         when(promise.tryFailure(cause)).thenReturn(true);
@@ -47,7 +47,7 @@ public class ChannelPromiseUtilTests {
     }
 
     @Test
-    public void shouldLogWarningWhenTryFailureReturnFalse() {
+    void shouldLogWarningWhenTryFailureReturnFalse() {
         ChannelPromise promise = mock(ChannelPromise.class);
         Throwable cause = new RuntimeException("test");
         when(promise.tryFailure(cause)).thenReturn(false);

@@ -10,9 +10,9 @@ import java.net.InetSocketAddress;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-public class RemoteAddressChannelRouterTests {
+class RemoteAddressChannelRouterTests {
     @Test
-    public void test() throws Exception {
+    void test() throws Exception {
         ByteBuf data = Unpooled.wrappedBuffer(new byte[0]);
         InetSocketAddress recipient = new InetSocketAddress("1.1.1.1", 1000);
         InetSocketAddress sender = new InetSocketAddress("2.2.2.2", 2000);

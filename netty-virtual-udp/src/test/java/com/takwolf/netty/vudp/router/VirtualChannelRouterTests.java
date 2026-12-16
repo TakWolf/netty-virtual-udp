@@ -7,9 +7,9 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.Mockito.*;
 
-public class VirtualChannelRouterTests {
+class VirtualChannelRouterTests {
     @Test
-    public void test() throws Exception {
+    void test() throws Exception {
         abstract class MyRouter implements VirtualChannelRouter<Integer, Void, Void> {}
         MyRouter router = mock(MyRouter.class, withSettings().defaultAnswer(CALLS_REAL_METHODS));
         ChildVirtualChannel channel = mock(ChildVirtualChannel.class);

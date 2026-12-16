@@ -11,9 +11,9 @@ import java.net.InetSocketAddress;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
-public class AbstractVirtualChannelTests {
+class AbstractVirtualChannelTests {
     @Test
-    public void testCreatePipeline() {
+    void testCreatePipeline() {
         Channel channel = mock(Channel.class);
         ChannelPipeline pipeline = AbstractVirtualChannel.createPipeline(channel);
 
@@ -22,7 +22,7 @@ public class AbstractVirtualChannelTests {
     }
 
     @Test
-    public void testToString1() {
+    void testToString1() {
         ChannelId channelId = mock(ChannelId.class);
         when(channelId.asShortText()).thenReturn("12345678");
 
@@ -36,7 +36,7 @@ public class AbstractVirtualChannelTests {
     }
 
     @Test
-    public void testToString2() {
+    void testToString2() {
         ChannelId channelId = mock(ChannelId.class);
         when(channelId.asShortText()).thenReturn("12345678");
 
@@ -50,7 +50,7 @@ public class AbstractVirtualChannelTests {
     }
 
     @Test
-    public void testToString3() {
+    void testToString3() {
         ChannelId channelId = mock(ChannelId.class);
         when(channelId.asShortText()).thenReturn("12345678");
 
@@ -64,7 +64,7 @@ public class AbstractVirtualChannelTests {
     }
 
     @Test
-    public void testToString4() {
+    void testToString4() {
         ChannelId channelId = mock(ChannelId.class);
         when(channelId.asShortText()).thenReturn("12345678");
 

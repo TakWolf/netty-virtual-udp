@@ -4,9 +4,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class RouteResultTests {
+class RouteResultTests {
     @Test
-    public void test() {
+    void test() {
         {
             RouteResult<Integer> result = RouteResult.of(1);
             assertTrue(result.ok());
