@@ -21,8 +21,8 @@ import io.netty.handler.logging.LoggingHandler;
 
 import java.nio.charset.StandardCharsets;
 
-public class ServerMain {
-    public static void main(String[] args) throws InterruptedException {
+public final class ServerMain {
+    static void main() throws InterruptedException {
         UserService userService = new UserService();
 
         EventLoopGroup bossGroup = new MultiThreadIoEventLoopGroup(1, NioIoHandler.newFactory());

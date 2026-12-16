@@ -25,8 +25,8 @@ import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 
-public class ClientMain {
-    public static void main(String[] args) throws InterruptedException, IOException {
+public final class ClientMain {
+    static void main() throws InterruptedException, IOException {
         UserService userService = new UserService();
         LoginInfo loginInfo = userService.getLoginInfo(1).orElseThrow();
         CryptoInfo cryptoInfo = CryptoInfo.fromLoginInfo(loginInfo, 0);
